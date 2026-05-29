@@ -1,0 +1,13 @@
+{
+  "name": "animated-identity-form",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "serve": "npx serve ."
+  },
+  "dependencies": {
+    "three": "^0.164.0"
+  },
+  "devDependencies": {}
+}
